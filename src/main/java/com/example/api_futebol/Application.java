@@ -1,4 +1,4 @@
-package com.example.api_lojas;
+package com.example.api_futebol;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
